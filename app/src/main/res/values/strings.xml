@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X 视频保存</string>
+    <string name="title">X 媒体保存 · 最高画质</string>
+    <string name="changelog">更新日志</string>
+    <string name="login">登录会话</string>
+    <string name="hint">推文链接，或 mp4 / m3u8 直链</string>
+    <string name="clear">✕</string>
+    <string name="parse">解析链接</string>
+    <string name="download">下载所选（视频+原图）</string>
+</resources>

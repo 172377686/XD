@@ -1,0 +1,18 @@
+# Android / Gradle
+*.iml
+.gradle/
+/build/
+/app/build/
+/local.properties
+/.idea/
+.DS_Store
+/captures/
+.externalNativeBuild
+.cxx
+
+# 签名密钥与私有凭证：绝不入库
+*.p12
+*.jks
+*.keystore
+*.pem
+token.txt

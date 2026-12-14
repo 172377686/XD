@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 系统浅色模式：整体亮蓝，文字恒为白色，保证对比度 -->
+<resources>
+    <color name="app_bg">#1D9BF0</color>
+    <color name="card_bg">#1877C8</color>
+    <color name="input_bg">#1066B0</color>
+    <color name="btn_primary">#0F1419</color>
+    <color name="btn_secondary">#536471</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_hint">#CCFFFFFF</color>
+    <color name="progress_track">#66FFFFFF</color>
+</resources>

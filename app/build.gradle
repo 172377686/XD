@@ -1,0 +1,31 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.xvideosaver'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.example.xvideosaver'
+        minSdk 26          // Android 8.0
+        targetSdk 34
+        versionCode 5
+        versionName '1.4'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// 零第三方依赖：网络用 HttpURLConnection，JSON 用 Android 内置 org.json，
+// 下载用系统 DownloadManager，主题用平台原生 Material 主题。
